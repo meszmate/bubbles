@@ -100,6 +100,16 @@ indenting and text wrapping.
 
 [reflow]: https://github.com/muesli/reflow
 
+## Tooltip
+
+A customizable tooltip component that supports rich placement and layout
+behavior including preferred/fallback placements, collision-aware flipping and
+shifting, delayed show/hide, optional arrows, and viewport-aware rendering.
+
+- Supports 12 explicit placements plus auto placement modes
+- Supports custom offsets, collision padding, and follow-cursor behavior
+- Renders as an overlay onto existing content
+
 ## List
 
 <img src="https://stuff.charm.sh/bubbles-examples/list.gif" width="600" alt="List Example">
